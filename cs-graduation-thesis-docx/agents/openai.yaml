@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Thesis DOCX"
+  short_description: "Generate CS thesis DOCX from code repositories"
+  default_prompt: "Generate a computer-science graduation thesis in Word format from this repository, using the thesis template and evidence-driven structure."

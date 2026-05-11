@@ -1,0 +1,20 @@
+{
+  "title_cn": "基于代码仓库分析的智能文档生成系统设计与实现",
+  "title_en": "Design and Implementation of an Intelligent Document Generation System Based on Code Repository Analysis",
+  "student_name": "张三",
+  "student_id": "2022000000",
+  "major": "计算机科学与技术",
+  "school": "某某大学计算机学院",
+  "advisor_name": "李老师",
+  "submit_date": "2026-06",
+  "keywords_cn": [
+    "代码仓库",
+    "毕业论文",
+    "文档自动生成"
+  ],
+  "keywords_en": [
+    "code repository",
+    "graduation thesis",
+    "document generation"
+  ]
+}
